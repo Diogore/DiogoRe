@@ -16,7 +16,6 @@ Atuo com tecnologia aplicada a operações, desenvolvendo automações, aplicaç
   <img src="assets/projects.svg" width="100%" alt="Automação de despacho, processamento de ordens, aplicações de processos e análise de desempenho">
 </p>
 
-As versões demonstrativas dos projetos estão em preparação. Os exemplos públicos utilizarão dados fictícios e não incluirão sistemas, códigos ou informações confidenciais de terceiros.
 
 ## Tecnologias
 
@@ -33,8 +32,6 @@ As versões demonstrativas dos projetos estão em preparação. Os exemplos púb
 <p align="center">
   <img src="assets/activity.svg" width="100%" alt="Estatísticas de atividade pública no GitHub; atualizadas por Python e GitHub Actions">
 </p>
-
-O gráfico é gerado com Python a partir de informações públicas do GitHub e atualizado diariamente por GitHub Actions. Ele representa eventos públicos recentes, não o total de contribuições privadas ou do histórico de commits.
 
 ## Contato
 
